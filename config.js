@@ -13,7 +13,7 @@
   'use strict';
 
   var STORAGE_API_KEY = 'vination5_api_url';
-  var DEFAULT_API_URL = '';
+  var DEFAULT_API_URL = 'https://script.google.com/macros/s/AKfycby-IqwcPVAPpcOxG178Bdm99rvoQU6ci6HaxRGS2kudz3hwlqhb9VjvIe2cKjslQ9QeMQ/exec';
 
   function getApiUrl() {
     try {
